@@ -1,0 +1,7 @@
+config.json
+data/
+*.pt
+__pycache__/
+*.py[cod]
+.venv/
+com/
